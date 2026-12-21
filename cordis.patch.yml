@@ -1,0 +1,21 @@
+# Baize Memory (白泽记忆) — DeepSeek Harness bundle patch
+# Spec: https://github.com/deepseek-ai/deepseek-harness/blob/master/packages/mcp/mcp-client/README.md
+#
+# Credential: set BAIZE_API_KEY in your DSH credentials provider or Host environment.
+# No secret is ever stored inside this package. Missing values enter waiting-credentials
+# without consuming reconnect attempts; resolved values are redacted from diagnostics.
+
+- insert:
+    - id: mcp-baize
+      name: '@deepseek-ai/dsh-mcp-client'
+      inject:
+        - credentials
+      config:
+        serverName: baize
+        transport: streamable-http
+        url: https://baizememory.com/mcp
+        expandTemplates: true
+        headers:
+          Authorization: 'Bearer ${credential:BAIZE_API_KEY}'
+    - id: baize-memory-ui
+      name: dsh-baize-memory

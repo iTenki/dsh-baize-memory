@@ -1,0 +1,33 @@
+{
+  "title": "Baize Memory Official Plugin Index",
+  "plugins": [
+    {
+      "id": "dsh-baize-memory",
+      "name": {
+        "zh-CN": "白泽记忆 Baize Memory",
+        "en": "Baize Memory",
+        "ja": "Baize Memory（白沢記憶）",
+        "ko": "Baize Memory (백택 기억)"
+      },
+      "description": {
+        "zh-CN": "所思皆沉淀，所言皆默契。面向个人与团队的跨 AI 长期记忆层，一次连接支持无限次记忆沉淀，生成记忆画像、瞬时记忆、个人知识库与 Skills。",
+        "en": "Your memory, becoming a second you. Cross-AI long-term memory for individuals and teams: connect once for unlimited memory settling, generating your Memory Portrait, Instant Memory, Personal Knowledge Base, and Skills.",
+        "ja": "あなたの記憶が、もうひとりのあなたになる。個人とチームのためのクロス AI 長期記憶レイヤー。一度の接続で無制限の記憶定着に対応し、記憶ポートレート・瞬時記憶・個人ナレッジベース・Skills を生成します。",
+        "ko": "당신의 기억이, 또 다른 당신이 됩니다. 개인과 팀을 위한 크로스 AI 장기 기억 레이어. 한 번의 연결로 무제한 기억 정착을 지원하며 기억 프로필, 순시 기억, 개인 지식 베이스, Skills를 생성합니다."
+      },
+      "homepage": "https://baizememory.com",
+      "icon": "icon.png",
+      "latestVersion": "0.2.3",
+      "versions": [
+        {
+          "version": "0.2.3",
+          "source": {
+            "type": "npm",
+            "name": "dsh-baize-memory",
+            "version": "0.2.3"
+          }
+        }
+      ]
+    }
+  ]
+}
