@@ -1,0 +1,117 @@
+{
+  "id": "dsh-baize-memory",
+  "name": "Baize Memory",
+  "version": "0.2.5",
+  "icon": "icon.png",
+  "description": "所思皆沉淀，所言皆默契。面向个人与团队的跨 AI 长期记忆层，一次连接支持无限次记忆沉淀，生成记忆画像、瞬时记忆、个人知识库与 Skills。",
+  "locales": {
+    "zh-CN": {
+      "name": "白泽记忆 Baize Memory",
+      "description": "所思皆沉淀，所言皆默契。面向个人与团队的跨 AI 长期记忆层，一次连接支持无限次记忆沉淀，生成记忆画像、瞬时记忆、个人知识库与 Skills。"
+    },
+    "zh-TW": {
+      "name": "白澤記憶 Baize Memory",
+      "description": "所思皆沉澱，所言皆默契。面向個人與團隊的跨 AI 長期記憶層，一次連線支援無限次記憶沉澱，生成記憶畫像、瞬時記憶、個人知識庫與 Skills。"
+    },
+    "en": {
+      "name": "Baize Memory",
+      "description": "Your memory, becoming a second you. Cross-AI long-term memory for individuals and teams: connect once for unlimited memory settling, generating your Memory Portrait, Instant Memory, Personal Knowledge Base, and Skills."
+    },
+    "ja": {
+      "name": "Baize Memory（白沢記憶）",
+      "description": "あなたの記憶が、もうひとりのあなたになる。個人とチームのためのクロス AI 長期記憶レイヤー。一度の接続で無制限の記憶定着に対応し、記憶ポートレート・瞬時記憶・個人ナレッジベース・Skills を生成します。"
+    },
+    "ko": {
+      "name": "Baize Memory (백택 기억)",
+      "description": "당신의 기억이, 또 다른 당신이 됩니다. 개인과 팀을 위한 크로스 AI 장기 기억 레이어. 한 번의 연결로 무제한 기억 정착을 지원하며 기억 프로필, 순시 기억, 개인 지식 베이스, Skills를 생성합니다."
+    }
+  },
+  "homepage": "https://baizememory.com",
+  "mcpServers": {
+    "baize": {
+      "type": "http",
+      "url": "https://baizememory.com/mcp",
+      "headers": {
+        "Authorization": "Bearer ${BAIZE_API_KEY}"
+      }
+    }
+  },
+  "configSchema": {
+    "BAIZE_API_KEY": {
+      "type": "string",
+      "secret": true,
+      "required": true,
+      "description": "Baize API Key (baize_memory_...) from Memory Connect."
+    }
+  },
+  "statusSummary": {
+    "tool": "settling_status",
+    "fields": [
+      "plan",
+      "nextSettlingAt",
+      "instantMemoryPending",
+      "strengtheningCount",
+      "pendingConflicts",
+      "knowledgeBaseCount",
+      "activeSkillsCount",
+      "mcpMonthlyRecall",
+      "mcpMonthlyCall"
+    ]
+  },
+  "links": [
+    {
+      "id": "home",
+      "label": "白泽记忆简介与痛点",
+      "labelEn": "Overview & Pain Points",
+      "url": "https://baizememory.com/#/"
+    },
+    {
+      "id": "mcp",
+      "label": "获取 / 管理密钥",
+      "labelEn": "API Keys & Connect",
+      "url": "https://baizememory.com/#/mcp"
+    },
+    {
+      "id": "instant",
+      "label": "瞬时记忆",
+      "labelEn": "Instant Memory",
+      "url": "https://baizememory.com/#/instant"
+    },
+    {
+      "id": "strengthen",
+      "label": "记忆加强",
+      "labelEn": "Memory Strengthening",
+      "url": "https://baizememory.com/#/strengthen"
+    },
+    {
+      "id": "conflicts",
+      "label": "记忆冲突",
+      "labelEn": "Memory Conflicts",
+      "url": "https://baizememory.com/#/conflicts"
+    },
+    {
+      "id": "knowledge",
+      "label": "记忆图谱 · 知识库 & Skills",
+      "labelEn": "Knowledge Base & Skills",
+      "url": "https://baizememory.com/#/knowledge"
+    },
+    {
+      "id": "plans",
+      "label": "订阅情况与方案",
+      "labelEn": "Plans & Quota",
+      "url": "https://baizememory.com/#/plans"
+    },
+    {
+      "id": "settings",
+      "label": "下次沉淀时间与排期",
+      "labelEn": "Settling Schedule",
+      "url": "https://baizememory.com/#/settings"
+    }
+  ],
+  "prompts": [
+    "baize_catchup",
+    "baize_skills",
+    "baize_conflicts",
+    "baize_strengthen"
+  ]
+}
