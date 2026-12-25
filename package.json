@@ -1,6 +1,6 @@
 {
   "name": "dsh-baize-memory",
-  "version": "0.2.8",
+  "version": "0.2.10",
   "type": "module",
   "description": "白泽记忆（Baize Memory）— 跨 AI 共享的长期记忆层，支持在 DeepSeek Harness 中可视化配置密钥并实时查看记忆状态、沉淀时间与订阅档位。",
   "homepage": "https://baizememory.com",
@@ -22,7 +22,8 @@
     "docs",
     "lib/index.js",
     "lib/client.js",
-    "lib/hook-core.js"
+    "lib/hook-core.js",
+    "lib/secret-store.js"
   ],
   "keywords": [
     "dsh",
