@@ -3,5 +3,21 @@
     "title": "Baize Memory（白澤記憶）",
     "description": "あなたの記憶が、もうひとりのあなたになる。個人とチームのためのクロス AI 長期記憶レイヤー。",
     "detail": "docs/DETAIL.ja.md"
+  },
+  "ui": {
+    "spaceLabel": "記憶スペース",
+    "spacePersonal": "個人記憶スペース",
+    "spaceTeam": "チーム記憶スペース",
+    "spaceDefault": "デフォルト記憶スペース",
+    "spaceReadOnly": "読み取り専用",
+    "spaceFrozen": "凍結中",
+    "spaceLocked": "ロック中",
+    "spaceLockedHint": "この API キーはこの記憶スペースに固定されているため、プラグインからは切り替えできません。",
+    "writeSaved": "瞬時記憶に保存しました。",
+    "writeDeduplicated": "すでに瞬時記憶にあるため、重複保存しませんでした。",
+    "writeQuarantined": "個人・プライバシー情報の可能性があるため共有チーム記憶スペースには保存されず、チームのプライバシー隔離領域に保留されました。",
+    "writeRejectedNoise": "保存しませんでした：あいさつや意味のない内容のようです。",
+    "writeRejectedSecret": "保存しませんでした：秘密鍵・パスワード・トークンが含まれている可能性があります。",
+    "permReadOnly": "この記憶スペースは読み取り専用のため、操作は適用されませんでした。"
   }
 }

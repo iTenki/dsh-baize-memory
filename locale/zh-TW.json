@@ -3,5 +3,21 @@
     "title": "Baize Memory（白澤記憶）",
     "description": "所思皆沉澱，所言皆默契。面向個人與團隊的跨 AI 長期記憶層，支援記憶畫像、瞬時記憶、記憶加強、記憶衝突與記憶圖譜（知識庫與 Skills）。",
     "detail": "docs/DETAIL.zh-TW.md"
+  },
+  "ui": {
+    "spaceLabel": "記憶空間",
+    "spacePersonal": "個人記憶空間",
+    "spaceTeam": "團隊記憶空間",
+    "spaceDefault": "預設記憶空間",
+    "spaceReadOnly": "唯讀",
+    "spaceFrozen": "已凍結",
+    "spaceLocked": "已鎖定",
+    "spaceLockedHint": "目前金鑰已鎖定到此記憶空間，無法在外掛內切換。",
+    "writeSaved": "已儲存到瞬時記憶。",
+    "writeDeduplicated": "該內容已存在於瞬時記憶，未重複寫入。",
+    "writeQuarantined": "內容疑似個人/隱私資訊，未寫入共享團隊記憶空間，已進入團隊隱私隔離區。",
+    "writeRejectedNoise": "未寫入：內容看起來是寒暄或無意義內容。",
+    "writeRejectedSecret": "未寫入：內容疑似包含金鑰、密碼或權杖等敏感資訊。",
+    "permReadOnly": "目前記憶空間為唯讀，無法執行該操作。"
   }
 }

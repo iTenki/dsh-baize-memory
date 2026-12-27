@@ -3,5 +3,21 @@
     "title": "Baize Memory（백택 기억）",
     "description": "당신의 기억이, 또 다른 당신이 됩니다. 개인과 팀을 위한 크로스 AI 장기 기억 레이어.",
     "detail": "docs/DETAIL.ko.md"
+  },
+  "ui": {
+    "spaceLabel": "기억 공간",
+    "spacePersonal": "개인 기억 공간",
+    "spaceTeam": "팀 기억 공간",
+    "spaceDefault": "기본 기억 공간",
+    "spaceReadOnly": "읽기 전용",
+    "spaceFrozen": "동결됨",
+    "spaceLocked": "잠김",
+    "spaceLockedHint": "이 API 키는 이 기억 공간에 고정되어 있어 플러그인에서 전환할 수 없습니다.",
+    "writeSaved": "순시 기억에 저장했습니다.",
+    "writeDeduplicated": "이미 순시 기억에 있어 중복 저장하지 않았습니다.",
+    "writeQuarantined": "개인/프라이버시 정보로 보여 공유 팀 기억 공간에 저장되지 않고 팀 프라이버시 격리 구역에 보관되었습니다.",
+    "writeRejectedNoise": "저장하지 않음: 인사말이나 의미 없는 내용으로 보입니다.",
+    "writeRejectedSecret": "저장하지 않음: 비밀 키, 비밀번호 또는 토큰이 포함된 것으로 보입니다.",
+    "permReadOnly": "이 기억 공간은 읽기 전용이라 작업이 적용되지 않았습니다."
   }
 }

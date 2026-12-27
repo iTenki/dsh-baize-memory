@@ -3,5 +3,21 @@
     "title": "Baize Memory (白泽记忆)",
     "description": "Your memory, becoming a second you. Cross-AI long-term memory with Memory Portrait, Instant Memory, Strengthening, Conflicts, and Memory Graph.",
     "detail": "docs/DETAIL.en.md"
+  },
+  "ui": {
+    "spaceLabel": "Memory Space",
+    "spacePersonal": "Personal memory spaces",
+    "spaceTeam": "Team memory spaces",
+    "spaceDefault": "Default memory space",
+    "spaceReadOnly": "Read-only",
+    "spaceFrozen": "Frozen",
+    "spaceLocked": "Locked",
+    "spaceLockedHint": "This API key is pinned to this memory space and cannot be switched from the plugin.",
+    "writeSaved": "Saved to Instant Memory.",
+    "writeDeduplicated": "Already in Instant Memory; not duplicated.",
+    "writeQuarantined": "Not saved to the shared team memory space; held in the team privacy quarantine.",
+    "writeRejectedNoise": "Not saved: the text looks like small talk or noise.",
+    "writeRejectedSecret": "Not saved: the text appears to contain a secret, password or token.",
+    "permReadOnly": "This memory space is read-only; the operation was not applied."
   }
 }

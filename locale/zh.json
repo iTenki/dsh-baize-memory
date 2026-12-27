@@ -3,5 +3,21 @@
     "title": "Baize Memory（白泽记忆）",
     "description": "所思皆沉淀，所言皆默契。面向个人与团队的跨 AI 长期记忆层，支持记忆画像、瞬时记忆、记忆加强、记忆冲突与记忆图谱（知识库与 Skills）。",
     "detail": "docs/DETAIL.zh.md"
+  },
+  "ui": {
+    "spaceLabel": "记忆空间",
+    "spacePersonal": "个人记忆空间",
+    "spaceTeam": "团队记忆空间",
+    "spaceDefault": "默认记忆空间",
+    "spaceReadOnly": "只读",
+    "spaceFrozen": "已冻结",
+    "spaceLocked": "已锁定",
+    "spaceLockedHint": "当前密钥已锁定到此记忆空间，无法在插件内切换。",
+    "writeSaved": "已保存到瞬时记忆。",
+    "writeDeduplicated": "该内容已存在于瞬时记忆，未重复写入。",
+    "writeQuarantined": "内容疑似个人/隐私信息，未写入共享团队记忆空间，已进入团队隐私隔离区。",
+    "writeRejectedNoise": "未写入：内容看起来是寒暄或无意义内容。",
+    "writeRejectedSecret": "未写入：内容疑似包含密钥、密码或令牌等敏感信息。",
+    "permReadOnly": "当前记忆空间为只读，无法执行该操作。"
   }
 }
