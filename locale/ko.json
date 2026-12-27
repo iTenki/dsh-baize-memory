@@ -5,6 +5,7 @@
     "detail": "docs/DETAIL.ko.md"
   },
   "ui": {
+    "btnSaveTest": "저장 후 사용",
     "spaceLabel": "기억 공간",
     "spacePersonal": "개인 기억 공간",
     "spaceTeam": "팀 기억 공간",

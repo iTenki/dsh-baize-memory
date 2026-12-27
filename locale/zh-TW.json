@@ -5,6 +5,7 @@
     "detail": "docs/DETAIL.zh-TW.md"
   },
   "ui": {
+    "btnSaveTest": "儲存並使用",
     "spaceLabel": "記憶空間",
     "spacePersonal": "個人記憶空間",
     "spaceTeam": "團隊記憶空間",

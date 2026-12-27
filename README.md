@@ -65,7 +65,7 @@ dsh plugin --profile web remove dsh-baize-memory
 ## 快速接入
 
 1. 登录 [baizememory.com](https://baizememory.com)，在 **记忆接入** 页面创建 `BAIZE_API_KEY`。
-2. 打开 **Plugins → dsh-baize-memory**，粘贴密钥并点击 **保存并测试**。
+2. 打开 **Plugins → dsh-baize-memory**，粘贴密钥并点击 **保存并使用**。
 3. 同时在 DSH 凭据管理中添加 `BAIZE_API_KEY`，或在启动前设置环境变量，供 MCP 工具直接调用：
 
 ```bash

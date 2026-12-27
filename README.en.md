@@ -65,7 +65,7 @@ dsh plugin --profile web remove dsh-baize-memory
 ## Quick Start
 
 1. Sign in at [baizememory.com](https://baizememory.com) and create a `BAIZE_API_KEY` on the **Memory Connect** page.
-2. Open **Plugins → dsh-baize-memory**, paste your key, and click **Save & Test**.
+2. Open **Plugins → dsh-baize-memory**, paste your key, and click **Save & Use**.
 3. Also provide `BAIZE_API_KEY` via DSH credentials or environment variables for MCP tools:
 
 ```bash

@@ -44,7 +44,7 @@ I hope Baize Memory brings a consistent experience across all your AI workflows.
 
 1. In DeepSeek Harness, open **Plugins → Add plugin**, select **npm official registry** (`registry.npmjs.org`), and install **`dsh-baize-memory`** (or run `dsh plugin --profile web add dsh-baize-memory`).
 2. Sign in at [baizememory.com](https://baizememory.com) and create a `BAIZE_API_KEY` on the **Memory Connect** page.
-3. Open **Plugins → dsh-baize-memory**, paste your key, and click **Save & Test**. Also provide `BAIZE_API_KEY` via DSH credentials or environment variables for MCP tools.
+3. Open **Plugins → dsh-baize-memory**, paste your key, and click **Save & Use**. Also provide `BAIZE_API_KEY` via DSH credentials or environment variables for MCP tools.
 
 ## How to Use in Daily Chat
 

@@ -5,6 +5,7 @@
     "detail": "docs/DETAIL.zh.md"
   },
   "ui": {
+    "btnSaveTest": "保存并使用",
     "spaceLabel": "记忆空间",
     "spacePersonal": "个人记忆空间",
     "spaceTeam": "团队记忆空间",

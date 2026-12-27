@@ -5,6 +5,7 @@
     "detail": "docs/DETAIL.en.md"
   },
   "ui": {
+    "btnSaveTest": "Save & Use",
     "spaceLabel": "Memory Space",
     "spacePersonal": "Personal memory spaces",
     "spaceTeam": "Team memory spaces",

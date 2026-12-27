@@ -5,6 +5,7 @@
     "detail": "docs/DETAIL.ja.md"
   },
   "ui": {
+    "btnSaveTest": "保存して使用",
     "spaceLabel": "記憶スペース",
     "spacePersonal": "個人記憶スペース",
     "spaceTeam": "チーム記憶スペース",

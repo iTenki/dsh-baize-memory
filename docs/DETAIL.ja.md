@@ -44,7 +44,7 @@ Baize Memory はもともと製品としてではなく、私自身が複数の 
 
 1. DeepSeek Harness で **Plugins → プラグイン追加** を開き、**npm 公式レジストリ**（`registry.npmjs.org`）から **`dsh-baize-memory`** をインストールします（または `dsh plugin --profile web add dsh-baize-memory`）。
 2. [baizememory.com](https://baizememory.com) にログインし、接続ページで `BAIZE_API_KEY` を作成します。
-3. **Plugins → dsh-baize-memory** を開き、キーを貼り付けて **保存してテスト** をクリックします。MCP ツールからも利用する場合は、DSH 認証情報または環境変数 `BAIZE_API_KEY` を設定してください。
+3. **Plugins → dsh-baize-memory** を開き、キーを貼り付けて **保存して使用** をクリックします。MCP ツールからも利用する場合は、DSH 認証情報または環境変数 `BAIZE_API_KEY` を設定してください。
 
 特別なコマンドは不要です。会話で自然に「Baize Memory の状態を確認して」「最近のプロジェクトと好みを思い出して」「これを覚えておいて」と話しかけるだけで利用できます。
 

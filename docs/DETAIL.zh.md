@@ -44,7 +44,7 @@
 
 1. 在 DeepSeek Harness 打开 **Plugins（插件）→ 添加插件**，选择 **npm 官方源**（`registry.npmjs.org`），输入 **`dsh-baize-memory`** 安装（或执行 `dsh plugin --profile web add dsh-baize-memory`）。
 2. 登录 [baizememory.com](https://baizememory.com)，在 **记忆接入** 页面创建 `BAIZE_API_KEY`。
-3. 打开 **Plugins → dsh-baize-memory**，粘贴密钥并点击 **保存并测试**；同时在 DSH 凭据管理或环境变量中设置 `BAIZE_API_KEY`，供 MCP 工具直接调用。
+3. 打开 **Plugins → dsh-baize-memory**，粘贴密钥并点击 **保存并使用**；同时在 DSH 凭据管理或环境变量中设置 `BAIZE_API_KEY`，供 MCP 工具直接调用。
 
 ## 日常怎么用
 
