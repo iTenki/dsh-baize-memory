@@ -15,7 +15,7 @@
     },
     "en": {
       "name": "Baize Memory",
-      "description": "Your memory, becoming a second you. Cross-AI long-term memory for individuals and teams: connect once for unlimited memory settling, generating your Memory Portrait, Instant Memory, Personal Knowledge Base, and Skills."
+      "description": "Your memory, becoming a second you. Your memory across every agent for individuals and teams: connect once for unlimited memory settling, generating your Memory Portrait, Instant Memory, Personal Knowledge Base, and Skills."
     },
     "ja": {
       "name": "Baize Memory（白沢記憶）",
@@ -28,7 +28,7 @@
   },
   "homepage": "https://baizememory.com",
   "mcpServers": {
-    "baize": {
+    "baize-memory": {
       "type": "http",
       "url": "https://baizememory.com/mcp",
       "headers": {
