@@ -1,6 +1,6 @@
 {
   "name": "dsh-baize-memory",
-  "version": "0.2.15",
+  "version": "0.2.16",
   "type": "module",
   "description": "Baize Memory（白泽记忆）— 面向个人与团队的多 AI 记忆层（Multi AI Memory layer），支持记忆空间（Memory Spaces）、主动 Hook 感知、记忆画像、知识图谱、Skills 与双时态回溯。",
   "homepage": "https://baizememory.com",
