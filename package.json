@@ -2,7 +2,7 @@
   "name": "dsh-baize-memory",
   "version": "0.2.15",
   "type": "module",
-  "description": "白泽记忆（Baize Memory）— 跨 AI 共享的长期记忆层，支持在 DeepSeek Harness 中可视化配置密钥并实时查看记忆状态、沉淀时间与订阅档位。",
+  "description": "Baize Memory（白泽记忆）— 面向个人与团队的多 AI 记忆层（Multi AI Memory layer），支持记忆空间（Memory Spaces）、主动 Hook 感知、记忆画像、知识图谱、Skills 与双时态回溯。",
   "homepage": "https://baizememory.com",
   "icon": "./icon.png",
   "exports": {
@@ -30,8 +30,11 @@
     "dsh-plugin",
     "deepseek-harness",
     "mcp",
-    "memory",
-    "baize"
+    "ai-memory",
+    "memory-layer",
+    "agent-memory",
+    "memory-spaces",
+    "baize-memory"
   ],
   "license": "UNLICENSED",
   "dsh": {
