@@ -17,14 +17,14 @@
       },
       "homepage": "https://baizememory.com",
       "icon": "icon.png",
-      "latestVersion": "0.2.3",
+      "latestVersion": "0.2.17",
       "versions": [
         {
-          "version": "0.2.3",
+          "version": "0.2.17",
           "source": {
             "type": "npm",
             "name": "dsh-baize-memory",
-            "version": "0.2.3"
+            "version": "0.2.17"
           }
         }
       ]

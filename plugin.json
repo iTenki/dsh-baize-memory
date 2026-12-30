@@ -1,7 +1,7 @@
 {
   "id": "dsh-baize-memory",
   "name": "Baize Memory",
-  "version": "0.2.16",
+  "version": "0.2.17",
   "icon": "icon.png",
   "description": "所思皆沉淀，所言皆默契。面向个人与团队的多 AI 记忆层（Multi AI Memory layer），支持记忆空间（Memory Spaces）、主动 Hook 感知、记忆画像、知识图谱、Skills、持有资产与双时态历史回溯。",
   "locales": {

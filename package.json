@@ -1,6 +1,6 @@
 {
   "name": "dsh-baize-memory",
-  "version": "0.2.16",
+  "version": "0.2.17",
   "type": "module",
   "description": "Baize Memory（白泽记忆）— 面向个人与团队的多 AI 记忆层（Multi AI Memory layer），支持记忆空间（Memory Spaces）、主动 Hook 感知、记忆画像、知识图谱、Skills 与双时态回溯。",
   "homepage": "https://baizememory.com",
@@ -23,7 +23,10 @@
     "lib/index.js",
     "lib/client.js",
     "lib/hook-core.js",
-    "lib/secret-store.js"
+    "lib/secret-store.js",
+    "screenshots.json",
+    "assets/memory-portrait.png",
+    "assets/08-start.png"
   ],
   "keywords": [
     "dsh",
@@ -43,6 +46,18 @@
     },
     "client": {
       "platform": "web"
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/iTenki/dsh-baize-memory.git"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/dsh-mcp-client": "*"
+  },
+  "peerDependenciesMeta": {
+    "@deepseek-ai/dsh-mcp-client": {
+      "optional": true
     }
   }
 }
